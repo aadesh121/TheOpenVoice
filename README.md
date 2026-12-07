@@ -1,10 +1,12 @@
 <div align="center">
 
- 🎙️ TheOpenVoice
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:333333,100:0f0f0f&height=240&section=header&text=TheOpenVoice&fontSize=78&fontColor=ffffff&fontAlignY=40&desc=Your%20words.%20Any%20Indian%20language.%20Beautiful%20voice.&descAlignY=62&descSize=20&animation=fadeIn" width="100%" alt="TheOpenVoice" />
 
-Your words. Any Indian language. Beautiful voice.
+<br/>
 
-A free, open-source text-to-speech studio powered by India's own Sarvam AI 🇮🇳
+<h1>🎙️ T H E O P E N V O I C E</h1>
+
+<h3><em>Free. Open Source. Unlimited. Powered by Sarvam AI 🇮🇳</em></h3>
 
 <br/>
 
