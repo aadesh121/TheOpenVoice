@@ -306,8 +306,8 @@ Minimal by design:
 - ⚡ Vite
 - 🎨 Tailwind CSS v4
 - 🧩 lucide-react (icons)
-- 🟢 **Node.js built-ins for the local proxy/server (no Express)
-- 🇮🇳 **Sarvam AI API for speech generation
+- 🟢 Node.js built-ins for the local proxy/server (no Express)
+- 🇮🇳 Sarvam AI API for speech generation
 
 ---
 
