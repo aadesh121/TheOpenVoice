@@ -15,7 +15,7 @@
 
 <br/>
 
-🗣️ 200+ Voices &nbsp;•&nbsp; 🌏 11 Indian Languages &nbsp;•&nbsp; 🎛️ Pro Controls &nbsp;•&nbsp; 📥 MP3/WAV Download &nbsp;•&nbsp; 🗂️ Built-in Library
+🗣️ 200+ Voices &nbsp;•&nbsp; 🎛️ Pro Controls &nbsp;•&nbsp; 📥 MP3/WAV Download &nbsp;•&nbsp; 🗂️ Built-in Library
 
 <br/>
 
@@ -36,7 +36,6 @@ TheOpenVoice is different.
 |---|---|
 | ✅ Unlimited text (paste whole scripts!) | ❌ No character limits |
 | ✅ 200+ natural voices | ❌ No sign-up / login |
-| ✅ 11 Indian languages + Hinglish | ❌ No paywall |
 | ✅ MP3 & WAV downloads | ❌ No API key in code |
 | ✅ Speed, pitch, loudness, expressiveness controls | ❌ No tracking / no nonsense |
 | ✅ Auto-saved personal library | ❌ No complicated setup |
@@ -58,7 +57,7 @@ Sarvam AI isn't just another AI API. It's built with a deep understanding of how
 
  🌟 Why Sarvam AI is awesome
 
-- 🗣️ Made for India: First-class support for 11 Indian languages
+- 🗣️ Made for India: First-class support for Indian languages
 - 🎭 Natural voices: The Bulbul TTS model family produces expressive, human-like speech
 - 🔀 Code-mixing friendly: Handles Hinglish and mixed-language text naturally
 - 🧑‍💻 Developer-friendly: Clean, simple REST APIs
