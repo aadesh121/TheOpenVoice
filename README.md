@@ -2,7 +2,7 @@
 
 <br/>
 
-<h2> 🇮🇳  𝗧 𝗛 𝗘 𝗢 𝗣 𝗘 𝗡 𝗩 𝗢 𝗜 𝗖 𝗘  🇮🇳</h2>
+<p> 🇮🇳  𝗧 𝗛 𝗘 𝗢 𝗣 𝗘 𝗡 𝗩 𝗢 𝗜 𝗖 𝗘  🇮🇳</p>
 
 <h3><em>Free. Open Source. Unlimited. Powered by Sarvam AI 🇮🇳</em></h3>
 
