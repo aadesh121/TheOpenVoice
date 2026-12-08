@@ -2,7 +2,7 @@
 
 <br/>
 
-<h1>🎙️ T H E O P E N V O I C E</h1>
+<h1>🇮🇳 T H E O P E N V O I C E 🇮🇳</h1>
 
 <h3><em>Free. Open Source. Unlimited. Powered by Sarvam AI 🇮🇳</em></h3>
 
@@ -306,8 +306,8 @@ Minimal by design:
 - ⚡ Vite
 - 🎨 Tailwind CSS v4
 - 🧩 lucide-react (icons)
-- 🟢 **Node.js built-ins for the local proxy/server (no Express)
-- 🇮🇳 **Sarvam AI API for speech generation
+- 🟢 Node.js built-ins for the local proxy/server (no Express)
+- 🇮🇳 Sarvam AI API for speech generation
 
 ---
 
